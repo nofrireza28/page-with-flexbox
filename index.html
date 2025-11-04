@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Galeri Film - Contoh Flexbox (CSS Murni)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Galeri Film Populer</h1>
+    </header>
+    <main>
+      <h2>Film Minggu Ini</h2>
+      <div id="gallery-container">
+        <div class="film-card">
+          <img
+            src="https://placehold.co/400x600/334155/ffffff?text=Poster+Film+1"
+            alt="Poster Film 1"
+            onerror="this.src='https://placehold.co/400x600?text=Error'"
+          />
+
+          <div class="card-content">
+            <h3>Penjelajah Galaksi</h3>
+            <p>
+              Sebuah petualangan epik melintasi bintang-bintang untuk menemukan
+              rumah baru...
+            </p>
+            <a
+              href="#"
+              class="card-button open-modal-btn"
+              data-title="Penjelajah Galaksi"
+              data-desc="Deskripsi lengkap: Sebuah petualangan epik melintasi bintang-bintang untuk menemukan rumah baru bagi umat manusia. Dibintangi oleh Aktor A, Aktris B. Durasi: 148 menit."
+            >
+              Lihat Detail
+            </a>
+          </div>
+        </div>
+        <div class="film-card">
+          <img
+            src="https://placehold.co/400x600/7c2d12/ffffff?text=Poster+Film+2"
+            alt="Poster Film 2"
+            onerror="this.src='https://placehold.co/400x600?text=Error'"
+          />
+
+          <div class="card-content">
+            <h3>Misteri Pulau Terkutuk</h3>
+            <p>
+              Sekelompok arkeolog menemukan rahasia kelam yang tersembunyi di
+              sebuah pulau...
+            </p>
+            <a
+              href="#"
+              class="card-button open-modal-btn"
+              data-title="Misteri Pulau Terkutuk"
+              data-desc="Deskripsi lengkap: Sekelompok arkeolog menemukan rahasia kelam yang tersembunyi di sebuah pulau terpencil. Mereka harus berjuang untuk selamat. Durasi: 112 menit."
+            >
+              Lihat Detail
+            </a>
+          </div>
+        </div>
+        <div class="film-card">
+          <img
+            src="https://placehold.co/400x600/166534/ffffff?text=Poster+Film+3"
+            alt="Poster Film 3"
+            onerror="this.src='https://placehold.co/400x600?text=Error'"
+          />
+
+          <div class="card-content">
+            <h3>Koki Super</h3>
+            <p>
+              Kisah seorang koki jalanan yang bercita-cita memenangkan kompetisi
+              masak...
+            </p>
+            <a
+              href="#"
+              class="card-button open-modal-btn"
+              data-title="Koki Super"
+              data-desc="Deskripsi lengkap: Kisah seorang koki jalanan yang bercita-cita memenangkan kompetisi masak paling bergengsi di dunia. Penuh dengan adegan memasak yang lezat. Durasi: 98 menit."
+            >
+              Lihat Detail
+            </a>
+          </div>
+        </div>
+        <div class="film-card">
+          <img
+            src="https://placehold.co/400x600/be123c/ffffff?text=Poster+Film+4"
+            alt="Poster Film 4"
+            onerror="this.src='https://placehold.co/400x600?text=Error'"
+          />
+
+          <div class="card-content">
+            <h3>Cinta di Musim Semi</h3>
+            <p>
+              Dua orang asing bertemu secara tidak sengaja dan menemukan cinta
+              saat bunga...
+            </p>
+            <a
+              href="#"
+              class="card-button open-modal-btn"
+              data-title="Cinta di Musim Semi"
+              data-desc="Deskripsi lengkap: Dua orang asing bertemu secara tidak sengaja dan menemukan cinta saat bunga sakura bermekaran. Sebuah drama romantis yang menghangatkan hati. Durasi: 120 menit."
+            >
+              Lihat Detail
+            </a>
+          </div>
+        </div>
+        <div class="film-card">
+          <img
+            src="https://placehold.co/400x600/4a044e/ffffff?text=Poster+Film+5"
+            alt="Poster Film 5"
+            onerror="this.src='https://placehold.co/400x600?text=Error'"
+          />
+          <div class="card-content">
+            <h3>Robot Terakhir</h3>
+            <p>
+              Di dunia pasca-apokaliptik, sebuah robot tua harus melindungi
+              harapan...
+            </p>
+            <a
+              href="#"
+              class="card-button open-modal-btn"
+              data-title="Robot Terakhir"
+              data-desc="Deskripsi lengkap: Di dunia pasca-apokaliptik, sebuah robot tua harus melindungi harapan terakhir umat manusia. Sebuah film fiksi ilmiah yang menyentuh. Durasi: 135 menit."
+            >
+              Lihat Detail
+            </a>
+          </div>
+        </div>
+        <div class="film-card">
+          <img
+            src="https://placehold.co/400x600/581c87/ffffff?text=Poster+Film+6"
+            alt="Poster Film 6"
+            onerror="this.src='https://placehold.co/400x600?text=Error'"
+          />
+
+          <div class="card-content">
+            <h3>Bayangan Kota</h3>
+            <p>
+              Seorang detektif veteran memburu seorang pembunuh bayaran yang
+              bersembunyi...
+            </p>
+            <a
+              href="#"
+              class="card-button open-modal-btn"
+              data-title="Bayangan Kota"
+              data-desc="Deskripsi lengkap: Seorang detektif veteran memburu seorang pembunuh bayaran yang bersembunyi di kegelapan kota metropolitan. Penuh aksi dan intrik. Durasi: 128 menit."
+            >
+              Lihat Detail
+            </a>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer>Copyright &copy; 2025 - Tugas Pemrograman Front-End.</footer>
+    <div id="detail-modal" class="modal-overlay">
+      <div class="modal-content">
+        <button id="close-modal-btn" class="modal-close-btn">&times;</button>
+        <h2 id="modal-title">Judul Film</h2>
+        <p id="modal-description">Deskripsi detail film akan muncul di sini.</p>
+      </div>
+    </div>
+    <script src="js/script.js"></script>
+  </body>
+</html>

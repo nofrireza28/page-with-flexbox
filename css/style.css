@@ -1,0 +1,232 @@
+/* Reset dasar dan pengaturan font global */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #f3f4f6; /* bg-gray-100 */
+  color: #1f2937; /* text-gray-800 */
+  line-height: 1.5;
+}
+
+/* Header Halaman */
+header {
+  background: linear-gradient(
+    to right,
+    #2563eb,
+    #4f46e5
+  ); /* bg-gradient-to-r from-blue-600 to-indigo-700 */
+  color: #ffffff; /* text-white */
+  padding: 1.5rem; /* p-6 */
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1),
+    0 2px 4px -1px rgba(0, 0, 0, 0.06); /* shadow-md */
+}
+
+header h1 {
+  font-size: 1.875rem; /* text-3xl */
+  font-weight: 700; /* font-bold */
+  text-align: center; /* text-center */
+}
+
+header p {
+  text-align: center; /* text-center */
+  color: #e0e7ff; /* text-indigo-200 */
+  margin-top: 0.25rem; /* mt-1 */
+}
+
+/* Konten Utama */
+main {
+  max-width: 80rem; /* max-w-7xl */
+  margin-left: auto;
+  margin-right: auto;
+  padding: 1.5rem; /* p-4 sm:p-6 lg:p-8 (disederhanakan) */
+}
+
+main h2 {
+  font-size: 1.5rem; /* text-2xl */
+  font-weight: 600; /* font-semibold */
+  color: #374151; /* text-gray-700 */
+  margin-bottom: 1.5rem; /* mb-6 */
+  text-align: center; /* text-center */
+}
+
+/* KONTAINER FLEXBOX UTAMA 
+          Ini adalah inti dari tata letak Flexbox.
+        */
+#gallery-container {
+  display: flex;
+  flex-wrap: wrap; /* Memperbolehkan item pindah baris (responsif) */
+  justify-content: center; /* Menengahkan item */
+  gap: 1.5rem; /* Memberi jarak antar item */
+}
+
+/* ITEM FLEX (KARTU FILM)
+          Setiap kartu adalah item flex.
+        */
+.film-card {
+  /* Properti Flex Item */
+  flex-grow: 1; /* (flex-1) Memperbolehkan kartu tumbuh */
+  flex-basis: 288px; /* (basis-72) Ukuran basis ideal */
+
+  /* Ukuran & Tampilan Kartu */
+  min-width: 280px; /* (min-w-[280px]) */
+  max-width: 384px; /* (max-w-sm) */
+  background-color: #ffffff; /* bg-white */
+  border-radius: 0.75rem; /* rounded-xl */
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -2px rgba(0, 0, 0, 0.05); /* shadow-lg */
+  overflow: hidden; /* overflow-hidden */
+
+  /* Kartu ini juga menjadi flex container (vertikal) */
+  display: flex;
+  flex-direction: column;
+
+  /* Transisi untuk hover effect */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.film-card:hover {
+  transform: scale(1.05); /* hover:scale-105 */
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1),
+    0 10px 10px -5px rgba(0, 0, 0, 0.04); /* hover:shadow-xl */
+}
+
+.film-card img {
+  width: 100%; /* w-full */
+  height: 384px; /* h-96 (dikonversi dari 24rem) */
+  object-fit: cover; /* object-cover */
+}
+
+/* Konten di dalam kartu (teks, tombol) */
+.card-content {
+  padding: 1.25rem; /* p-5 */
+
+  /* Ini penting untuk mendorong tombol ke bawah */
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1; /* Memastikan konten ini mengisi sisa ruang */
+}
+
+.card-content h3 {
+  font-size: 1.25rem; /* text-xl */
+  font-weight: 700; /* font-bold */
+  color: #111827; /* text-gray-900 */
+  margin-bottom: 0.5rem; /* mb-2 */
+}
+
+.card-content p {
+  font-size: 0.875rem; /* text-sm */
+  color: #4b5563; /* text-gray-600 */
+  margin-bottom: 1rem; /* mb-4 */
+}
+
+.card-button {
+  /* Ini adalah kunci agar tombol selalu di bawah */
+  margin-top: auto; /* mt-auto */
+
+  display: block; /* Agar lebar 100% berfungsi */
+  width: 100%; /* w-full */
+  text-align: center; /* text-center */
+  background-color: #3b82f6; /* bg-blue-500 */
+  color: #ffffff; /* text-white */
+  padding: 0.5rem 1rem; /* py-2 px-4 */
+  border-radius: 0.5rem; /* rounded-lg */
+  font-weight: 600; /* font-semibold */
+  text-decoration: none; /* Menghilangkan garis bawah tautan */
+  transition: background-color 0.3s ease; /* transition-colors */
+}
+
+.card-button:hover {
+  background-color: #2563eb; /* hover:bg-blue-600 */
+}
+
+/* Footer Halaman */
+footer {
+  text-align: center; /* text-center */
+  padding: 1.5rem; /* p-6 */
+  margin-top: 2rem; /* mt-8 */
+  color: #6b7280; /* text-gray-500 */
+  font-size: 0.875rem; /* text-sm */
+  border-top: 1px solid #e5e7eb; /* border-t border-gray-200 */
+}
+
+/* --- STYLES UNTUK MODAL (JavaScript) --- */
+.modal-overlay {
+  /* Tampilan awal (tersembunyi) */
+  visibility: hidden;
+  opacity: 0;
+
+  /* Tampilan saat aktif */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7); /* Latar belakang gelap transparan */
+
+  /* Posisikan modal di tengah */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1.5rem;
+
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+  z-index: 1000;
+}
+
+.modal-content {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 500px; /* Lebar maksimum modal */
+  position: relative; /* Untuk tombol close */
+
+  /* Transisi untuk efek 'pop' */
+  transform: scale(0.9);
+  transition: transform 0.3s ease;
+}
+
+.modal-content h2 {
+  /* Hapus text-align: center dari main h2 */
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #111827;
+}
+
+.modal-content p {
+  color: #4b5563;
+  margin-bottom: 1.5rem;
+}
+
+.modal-close-btn {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #9ca3af;
+  background: none;
+  border: none;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.modal-close-btn:hover {
+  color: #1f2937;
+}
+
+/* Kelas ini akan ditambahkan ke <body> oleh JavaScript */
+.modal-open .modal-overlay {
+  visibility: visible;
+  opacity: 1;
+}
+
+.modal-open .modal-content {
+  transform: scale(1);
+}
